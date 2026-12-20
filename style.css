@@ -69,3 +69,8 @@ a.card.mod:hover .lm{background:var(--blue);color:#fff}
 section[id]{scroll-margin-top:84px}
 .brand{display:flex;align-items:center}.brand img{height:38px;width:auto}
 .flogo{height:34px;width:auto;margin-bottom:8px}
+.cards.mods{grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}
+.nexo-band{display:flex;align-items:center;gap:18px;margin-top:22px;background:var(--navy);color:#dbe4ff;border-radius:22px;padding:22px 26px;text-decoration:none}
+.nexo-band .ico{margin:0;flex:none;background:var(--teal)}.nexo-band h3{color:#fff;font-size:21px;margin-bottom:2px}.nexo-band p{margin:0;font-size:16px}
+.nexo-band:hover{box-shadow:0 14px 32px rgba(8,27,86,.3)}
+.across{margin-top:20px;font-size:15.5px;color:#4d5d8c;max-width:820px}
