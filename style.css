@@ -55,3 +55,8 @@ input:focus,textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
 .box{margin-top:28px;background:#fff;border-radius:20px;padding:24px;box-shadow:var(--sh)}.box .mail{font:700 22px 'Inter',sans-serif;color:var(--navy);margin:6px 0 12px;user-select:all}
 .box textarea{background:var(--bg)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.cards.mods{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+a.card.mod{display:block;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+a.card.mod:hover,a.card.mod:focus-visible{transform:translateY(-3px);box-shadow:0 14px 32px rgba(26,52,130,.16)}
+a.card.mod:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+section[id]{scroll-margin-top:84px}
