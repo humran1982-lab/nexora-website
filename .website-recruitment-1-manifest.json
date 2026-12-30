@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-30T12:15:26.374Z",
+  "files": [
+    {
+      "file": "features.html",
+      "before": "835e3bde4a241cd5535825a2584418bf826ace276a36a7486a93b9e5782f47e5",
+      "after": "6e308765485581dfd89c149980eea11e15f9f1877d00219ff0a6a1ef9787e06d"
+    },
+    {
+      "file": "index.html",
+      "before": "1e1b9ad4866c4ea5a8077daaab007777d59b545249f046de4944a657ab7a651a",
+      "after": "3a22beadbeb67b69dd9c7f48869e373b9f9f19918014afbf8d3e16f55b7c23e1"
+    },
+    {
+      "file": "why.html",
+      "before": "b5fff7beb9d7e850ae12330fafe887e34ca043f2d284cacf088f9622a8794c00",
+      "after": "34a15a491eaf7f07acd2e862b66f1f1f27e340b8f7e9c7e69a3fd6551f711c7d"
+    }
+  ]
+}
